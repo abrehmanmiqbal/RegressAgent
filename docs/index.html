@@ -15,7 +15,7 @@
   <p class="badge">Alpha pre-release v0.1.0 · MIT · Python 3.11/3.12 · runs on your machine</p>
   <h1>Your agent still sounds right.<br>Did it still <em>do</em> the right thing?</h1>
   <p class="lead">RegressAgent records how your AI agent behaved, then compares before and after a change. It catches regressions that a text check misses, such as an agent that silently stops calling a tool.</p>
-  <p><a class="btn primary" href="#try">Try it in 2 minutes</a> <a class="btn" href="https://github.com/abrehmanmiqbal/RegressAgent/releases/tag/v0.1.0">Release notes</a> <a class="btn" href="https://github.com/abrehmanmiqbal/RegressAgent">Source</a></p>
+  <p><a class="btn primary" href="#try">See it in 20 seconds</a> <a class="btn" href="https://github.com/abrehmanmiqbal/RegressAgent/releases/tag/v0.1.0">Release notes</a> <a class="btn" href="https://github.com/abrehmanmiqbal/RegressAgent">Source</a></p>
 </section>
 
 <section id="problem">
@@ -46,13 +46,25 @@ verdict: regressed
 
 <section id="try">
   <h2>Try it</h2>
+  <p>See the idea in 20 seconds. This replays a <strong>recorded</strong> run of the bundled demo; nothing is executed in your browser.</p>
+  <div class="demo">
+    <div class="btnrow">
+      <button type="button" id="demo-good" class="btn primary">1. Run the good agent</button>
+      <button type="button" id="demo-bad" class="btn" disabled>2. Run the changed agent</button>
+      <button type="button" id="demo-compare" class="btn" disabled>3. Compare</button>
+      <button type="button" id="demo-reset" class="btn">Reset</button>
+    </div>
+    <pre class="term" id="demo-out" aria-live="polite" aria-label="Recorded demo output">Press step 1 to start. (This needs JavaScript; the real output is also shown above.)</pre>
+  </div>
+  <h3>Run it on your own machine</h3>
   <p>Not on PyPI yet, so install from the source (Python 3.11 or 3.12):</p>
-  <pre class="term">git clone https://github.com/abrehmanmiqbal/RegressAgent.git
+  <pre class="term" id="install-commands">git clone https://github.com/abrehmanmiqbal/RegressAgent.git
 cd RegressAgent
 python3 -m venv .venv &amp;&amp; source .venv/bin/activate
 pip install -e .
 regressagent demo
 regressagent serve      # open the "Open the UI" link it prints</pre>
+  <p><button type="button" id="copy-install" class="btn">Copy commands</button> <span id="copy-status" class="muted" role="status"></span></p>
   <p class="muted">Windows: use WSL2 (not tested natively). Full instructions are in the README.</p>
 </section>
 
@@ -68,5 +80,6 @@ regressagent serve      # open the "Open the UI" link it prints</pre>
 </section>
 </main>
 <footer><p>MIT licensed · <a href="https://github.com/abrehmanmiqbal/RegressAgent">github.com/abrehmanmiqbal/RegressAgent</a></p></footer>
+<script src="demo.js"></script>
 </body>
 </html>

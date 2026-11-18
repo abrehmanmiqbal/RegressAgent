@@ -17,3 +17,7 @@ code{font-family:ui-monospace,Menlo,monospace;background:var(--card);border:1px 
 .grid li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}.grid h3{margin:.1rem 0 .3rem;font-size:1.05rem}.grid p{margin:0;color:var(--muted);font-size:.95rem}
 footer{border-top:1px solid var(--line);padding:1.2rem;text-align:center;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.btnrow{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+button.btn{font:inherit;cursor:pointer}.btn[disabled]{opacity:.45;cursor:not-allowed}
+#demo-out{min-height:11rem;white-space:pre-wrap;word-break:break-word}
